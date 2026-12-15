@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-22",
+ "updated": "2026-12-15",
  "source": "roadrun.co.kr",
- "count": 652,
+ "count": 690,
  "races": [
   {
    "date": "2026-01-01",
@@ -211,7 +211,7 @@
    ],
    "organizer": "기호일보",
    "phone": "00-1600-3962",
-   "registration": "2025년12월17일~2026년1월8일",
+   "registration": "2027년11월24일~2027년1월8일",
    "homepage": "http://kihogprun.co.kr/"
   },
   {
@@ -7589,7 +7589,7 @@
   {
    "date": "2026-11-07",
    "dow": "토",
-   "name": "평화의섬 2026 국무총리기국제생활체육구간 마라톤",
+   "name": "평화의섬 2026 국무총리기 생활체육구간마라톤",
    "location": "제주 서부일주로 10개소 구간",
    "region": "제주",
    "distances": [
@@ -8548,7 +8548,7 @@
   {
    "date": "2026-11-15",
    "dow": "일",
-   "name": "제3회 무등산더블하트국제트레일런대회 추가접수",
+   "name": "제3회 무등산더블하트국제트레일런",
    "location": "조선대학교",
    "region": null,
    "distances": [
@@ -8768,7 +8768,7 @@
   {
    "date": "2026-11-22",
    "dow": "일",
-   "name": "부산항일학생의거86주년기념 부산시민이어달리기",
+   "name": "부산항일학생의거86주년 부산시민이어달리기",
    "location": "부산시내 중앙로구덕운동장~초읍",
    "region": "부산",
    "distances": [
@@ -9248,23 +9248,8 @@
    ],
    "organizer": "인천광역시육상연맹",
    "phone": "00-1866-1718",
-   "registration": "2026년8월14일~2026년11월20일",
+   "registration": "2026년8월14일~2026년11월30일",
    "homepage": "http://roadracing.co.kr/"
-  },
-  {
-   "date": "2026-12-06",
-   "dow": "일",
-   "name": "2026 대전보문산트레일",
-   "location": "오월드 주차장",
-   "region": null,
-   "distances": [
-    "15km",
-    "10km"
-   ],
-   "organizer": "명품/파브코리아",
-   "phone": "010-3526-9120",
-   "registration": "2026년8월28일~2026년12월5일",
-   "homepage": "http://www.mtrailrun.kr/"
   },
   {
    "date": "2026-12-06",
@@ -9387,7 +9372,7 @@
    ],
    "organizer": "채널A",
    "phone": "031-821-9940",
-   "registration": "2026년10월21일~2026년11월20일",
+   "registration": "2026년10월21일~2026년12월1일",
    "homepage": "http://charun.co.kr"
   },
   {
@@ -9455,21 +9440,6 @@
   {
    "date": "2026-12-13",
    "dow": "일",
-   "name": "부산금정산성트레일",
-   "location": "금정산성공원",
-   "region": null,
-   "distances": [
-    "18km",
-    "10km"
-   ],
-   "organizer": "파브코리아/명품",
-   "phone": "010-3526-9120",
-   "registration": "2026년8월15일~2026년12월12일",
-   "homepage": "http://www.mtrailrun.kr/"
-  },
-  {
-   "date": "2026-12-13",
-   "dow": "일",
    "name": "2026 시즌마감마라톤대회",
    "location": "인천아사이드 경기장 북측 광장",
    "region": "인천",
@@ -9480,8 +9450,25 @@
    ],
    "organizer": "기호일보 · 로드스포츠",
    "phone": "00-1600-3962",
-   "registration": "2026년10월20일~2026년11월23일",
+   "registration": "2026년10월20일~2026년12월4일",
    "homepage": "http://42195race.com/"
+  },
+  {
+   "date": "2026-12-19",
+   "dow": "토",
+   "name": "2026금산 송년 무료 초청 마라톤 축제",
+   "location": "금산세계인삼엑스포주차장",
+   "region": "충남 금산",
+   "distances": [
+    "풀",
+    "10km",
+    "4km",
+    "20km"
+   ],
+   "organizer": "전국마라톤협회",
+   "phone": "042- 638-1080",
+   "registration": "2026년11월24일~2026년12월1일",
+   "homepage": "http://mara1080.com/event/48ef8481-d64a-4806-85ed-27293c4ea478"
   },
   {
    "date": "2026-12-27",
@@ -9526,7 +9513,7 @@
    ],
    "organizer": "(사)대한생활체육마라톤협회",
    "phone": "00-1644-4219",
-   "registration": "2026년10월28일~2026년12월8일",
+   "registration": "2026년10월28일~2026년12월14일",
    "homepage": "http://www.xn--zl2bt5ndwfh3g20k.kr/"
   },
   {
@@ -9543,6 +9530,20 @@
    "phone": "010-3503-4558",
    "registration": "2026년10월28일~2026년12월10일",
    "homepage": "http://r.dgrunner.co.kr"
+  },
+  {
+   "date": "2027-01-04",
+   "dow": "월",
+   "name": "2027 네버스탑 1500K 돌파 팀 마라톤",
+   "location": "전국",
+   "region": null,
+   "distances": [
+    "팀마라톤1500K"
+   ],
+   "organizer": "컴포트",
+   "phone": "031-213-4749",
+   "registration": "2026년12월8일~2026년12월31일",
+   "homepage": "http://comport.kr/sub/NEVERSTOP/index.html"
   },
   {
    "date": "2027-01-10",
@@ -9592,6 +9593,21 @@
    "homepage": "http://ysmarathon.co.kr/info/summary"
   },
   {
+   "date": "2027-01-17",
+   "dow": "일",
+   "name": "광주 무등산트레일",
+   "location": "증심사버스종점 표지석앞",
+   "region": null,
+   "distances": [
+    "20km",
+    "12km"
+   ],
+   "organizer": "파브코리아/명품",
+   "phone": "010-3526-9120",
+   "registration": "2026년12월6일~2027년1월16일",
+   "homepage": "http://www.mtrailrun.kr/"
+  },
+  {
    "date": "2027-01-23",
    "dow": "토",
    "name": "2027 북극곰 마라톤",
@@ -9606,6 +9622,54 @@
    "phone": "02-2636-7775",
    "registration": "2026년11월4일~2027년1월17일",
    "homepage": "http://polarbearrun.kr"
+  },
+  {
+   "date": "2027-01-24",
+   "dow": "일",
+   "name": "스노우 트레일 런 태백 2027",
+   "location": "태백 고원체육관",
+   "region": "강원 태백",
+   "distances": [
+    "17k",
+    "30k"
+   ],
+   "organizer": "태백철인3종협회",
+   "phone": "010-5605-9059",
+   "registration": "2026년11월25일~2026년12월31일",
+   "homepage": "http://snowtrail.kr"
+  },
+  {
+   "date": "2027-01-30",
+   "dow": "토",
+   "name": "대관령시리즈 겨울편 트레일런&트레킹",
+   "location": "대관령 하늘목장",
+   "region": null,
+   "distances": [
+    "10km",
+    "5km",
+    "600m",
+    "1.2km"
+   ],
+   "organizer": "국대레포츠 · 도어투아웃",
+   "phone": "010-8389-2074",
+   "registration": "2026년11월23일~2027년1월8일",
+   "homepage": "http://daegwallyeongrun.com/ko"
+  },
+  {
+   "date": "2027-01-30",
+   "dow": "토",
+   "name": "2027 동계훈련마라톤대회",
+   "location": "화성궁평항일원",
+   "region": "경기 화성",
+   "distances": [
+    "하프",
+    "10km",
+    "32km"
+   ],
+   "organizer": "기호일보 · 로드스포츠",
+   "phone": "00-1600-3962",
+   "registration": "2026년11월23일~2027년1월15일",
+   "homepage": "http://kihogprun.co.kr"
   },
   {
    "date": "2027-01-31",
@@ -9638,19 +9702,50 @@
    "homepage": "http://mara1080.com/event/c0c0a4a4-eb54-4f93-a0b8-f21d9b2bd168"
   },
   {
+   "date": "2027-02-14",
+   "dow": "일",
+   "name": "2027 초코런",
+   "location": "신정교하부육상트랙구장",
+   "region": null,
+   "distances": [
+    "10km",
+    "5km"
+   ],
+   "organizer": "(사)열린사회자원봉사연합",
+   "phone": "00-1644-4219",
+   "registration": "2026년11월25일~2027년1월27일",
+   "homepage": "http://www.chocorun.kr/"
+  },
+  {
+   "date": "2027-02-14",
+   "dow": "일",
+   "name": "2027 대구 붕어빵트레일",
+   "location": "앞산 강당골입구",
+   "region": null,
+   "distances": [
+    "22km",
+    "10km"
+   ],
+   "organizer": "파브코리아/명품",
+   "phone": "010-3526-9120",
+   "registration": "2026년12월1일~2027년2월13일",
+   "homepage": "http://www.mtrailrun.kr/"
+  },
+  {
    "date": "2027-02-20",
    "dow": "토",
-   "name": "2027 희망 청춘 런",
+   "name": "2027 낭만러너마라톤",
    "location": "신정교 하부 영롱이 억새구장",
    "region": null,
    "distances": [
     "하프",
     "10km",
-    "5km"
+    "5km",
+    "32 km"
    ],
    "organizer": "(사)중소자영업총연합회",
    "phone": "02-888-8805",
-   "registration": "2026년11월4일~2027년2월11일",
+   "registration": "2026년11월4일~2027년2월14일",
    "homepage": "http://hope-young.kr"
   },
   {
@@ -9666,7 +9761,7 @@
    ],
    "organizer": "밀양시",
    "phone": "055-359-5965",
-   "registration": "2026년11월2일~2027년1월10일",
+   "registration": "2026년11월2일~2026년12월10일",
    "homepage": "http://www.miryangmarathon.com"
   },
   {
@@ -9684,6 +9779,38 @@
    "phone": "042-638-1080",
    "registration": "2026년9월16일~2026년12월20일",
    "homepage": "http://mara1080.com/event/3a1225a6-b473-4fb7-8f26-cda304cff617"
+  },
+  {
+   "date": "2027-02-20",
+   "dow": "토",
+   "name": "2027 전마협 청주 무심천 노을 마라톤",
+   "location": "청주 무심천 롤러스케이트장",
+   "region": "충북 청주",
+   "distances": [
+    "10km",
+    "5km"
+   ],
+   "organizer": "전국마라톤협회",
+   "phone": "042- 638-1080",
+   "registration": "2026년11월20일~2027년2월20일",
+   "homepage": "http://mara1080.com/event/b8949d3b-ed3e-4cc5-86d1-49f7e1b02546"
+  },
+  {
+   "date": "2027-02-21",
+   "dow": "일",
+   "name": "2027 고구려마라톤",
+   "location": "성북구 우이천 다목적광장",
+   "region": null,
+   "distances": [
+    "풀",
+    "하프",
+    "10km",
+    "32Km 코스"
+   ],
+   "organizer": "러너블 주식회사",
+   "phone": "02-2031-1935",
+   "registration": "2026년12월8일~2026년1월22일",
+   "homepage": "http://runable.me"
   },
   {
    "date": "2027-02-21",
@@ -9705,8 +9832,23 @@
   {
    "date": "2027-02-27",
    "dow": "토",
-   "name": "희망드림 제24회 동계마라톤대회",
-   "location": "여의도 한강 물빛광장",
+   "name": "런텐 세종 전국 10K 대회",
+   "location": "금강 러닝성지",
+   "region": null,
+   "distances": [
+    "10km",
+    "5km"
+   ],
+   "organizer": "(주)러닝브레이커 · 전국러닝협회",
+   "phone": "042-710-2058",
+   "registration": "2026년11월24일~2027년1월31일",
+   "homepage": "http://runten.co.kr"
+  },
+  {
+   "date": "2027-02-27",
+   "dow": "토",
+   "name": "희망드림 제24회 동계 국제마라톤대회",
+   "location": "여의도(한강) 물빛광장",
    "region": null,
    "distances": [
     "하프",
@@ -9786,6 +9928,23 @@
    "homepage": "http://daegumarathon.daegu.go.kr"
   },
   {
+   "date": "2027-02-28",
+   "dow": "일",
+   "name": "전북특별자치도 3.1절 마라톤",
+   "location": "전주월드컵경기장",
+   "region": "전북 전주",
+   "distances": [
+    "하프",
+    "10km",
+    "5km",
+    "31km"
+   ],
+   "organizer": "(주)전북중앙신문",
+   "phone": "063-230-9100",
+   "registration": "2026년11월30일~2027년1월20일",
+   "homepage": "http://jbrun31.com"
+  },
+  {
    "date": "2027-03-01",
    "dow": "월",
    "name": "2027 머니투데이방송 삼일절 마라톤",
@@ -9800,6 +9959,22 @@
    "phone": "042- 638-1080",
    "registration": "2026년10월6일~2027년3월1일",
    "homepage": "http://mara1080.com/event/83acaaf1-1e30-411a-ac71-5e909ba1f7d9"
+  },
+  {
+   "date": "2027-03-06",
+   "dow": "토",
+   "name": "2027 안양천 새봄맞이 마라톤",
+   "location": "신정교 하부 영롱이 억새구장",
+   "region": null,
+   "distances": [
+    "하프",
+    "10km",
+    "5km"
+   ],
+   "organizer": "(사)국민성공시대",
+   "phone": "02-569-5551",
+   "registration": "2026년12월9일~2027년2월28일",
+   "homepage": "http://new-spring.kr/"
   },
   {
    "date": "2027-03-07",
@@ -9833,6 +10008,38 @@
    "homepage": "http://bskrun.co.kr/"
   },
   {
+   "date": "2027-03-07",
+   "dow": "일",
+   "name": "제15회 안중근 평화 마라톤",
+   "location": "여의도한강공원 물빛광장",
+   "region": null,
+   "distances": [
+    "하프",
+    "10km",
+    "5km"
+   ],
+   "organizer": "안중근청년아카데미",
+   "phone": "02-336-1588",
+   "registration": "2026년12월4일~2027년2월28일",
+   "homepage": "http://ajgrun.kr/"
+  },
+  {
+   "date": "2027-03-13",
+   "dow": "토",
+   "name": "제21회 창녕부곡온천마라톤",
+   "location": "창녕스포츠파크 5구장",
+   "region": null,
+   "distances": [
+    "하프",
+    "10km",
+    "5km"
+   ],
+   "organizer": "창녕군체육회 · (주)경남신문사",
+   "phone": "055-210-6104",
+   "registration": "2026년12월7일~2027년1월8일",
+   "homepage": "http://www.cngmarathon.co.kr"
+  },
+  {
    "date": "2027-03-13",
    "dow": "토",
    "name": "2027 금산 인삼 웰빙 마라톤대회",
@@ -9851,6 +10058,35 @@
   {
    "date": "2027-03-14",
    "dow": "일",
+   "name": "제15회 산불예방 남산 우정마라톤",
+   "location": "장충단공원 (장충단 야구장 앞",
+   "region": null,
+   "distances": [
+    "15km",
+    "8km"
+   ],
+   "organizer": "(사)한국산악마라톤연맹",
+   "phone": "02-424-2195",
+   "registration": "2026년11월29일~2027년2월14일",
+   "homepage": "http://koreatrail.net"
+  },
+  {
+   "date": "2027-03-14",
+   "dow": "일",
+   "name": "2027성주참외전국마라톤",
+   "location": "성주별고을운동장",
+   "region": null,
+   "distances": [
+    "추후안내"
+   ],
+   "organizer": "성주군체육회",
+   "phone": "054-931-1414",
+   "registration": "2026년12월21일~2026년12월31일",
+   "homepage": "http://sjmelon.kr"
+  },
+  {
+   "date": "2027-03-14",
+   "dow": "일",
    "name": "2027 부산다대포마라톤",
    "location": "부산 다대포해변공원 도로 앞",
    "region": "부산",
@@ -9861,8 +10097,24 @@
    ],
    "organizer": "부산다대포마라톤조직위",
    "phone": "051-710-2030",
-   "registration": "2026년11월17일~2026년12월5일",
+   "registration": "2026년11월17일~2026년12월20일",
    "homepage": "http://dadaeporun.kr"
+  },
+  {
+   "date": "2027-03-14",
+   "dow": "일",
+   "name": "제2회 청춘레이스",
+   "location": "우이천 다목적광장",
+   "region": null,
+   "distances": [
+    "하프",
+    "10km",
+    "5km"
+   ],
+   "organizer": "행복한가게",
+   "phone": "02-877-3335",
+   "registration": "2026년12월1일~2027년3월7일",
+   "homepage": "http://youngrace.kr/"
   },
   {
    "date": "2027-03-14",
@@ -9880,6 +10132,38 @@
    "homepage": "http://mara1080.com/event/2b3a03c4-4fc6-4d34-8a33-2449fafcaa23"
   },
   {
+   "date": "2027-03-20",
+   "dow": "토",
+   "name": "2027 제11회 포항철강마라톤",
+   "location": "송도해수욕장 일원",
+   "region": null,
+   "distances": [
+    "10km",
+    "5km",
+    "5km 학생"
+   ],
+   "organizer": "경북매일신문",
+   "phone": "00-1600-3949",
+   "registration": "2027년1월4일~2027년1월31일",
+   "homepage": "http://phsteelrun.com"
+  },
+  {
+   "date": "2027-03-21",
+   "dow": "일",
+   "name": "2027 아산희망나눔 마라톤",
+   "location": "아산 은행나무길",
+   "region": "충남 아산",
+   "distances": [
+    "10km",
+    "5km",
+    "걷기"
+   ],
+   "organizer": "주식회사 오소컴퍼니",
+   "phone": "010-4985-5878",
+   "registration": "2026년12월4일~2026년3월20일",
+   "homepage": "http://asanhope2027.imweb.me/"
+  },
+  {
    "date": "2027-03-21",
    "dow": "일",
    "name": "2027 서울마라톤",
@@ -9893,6 +10177,54 @@
    "phone": "02-361-1410",
    "registration": "2026년6월8일~2026년6월18일",
    "homepage": "http://seoul-marathon.com"
+  },
+  {
+   "date": "2027-03-27",
+   "dow": "토",
+   "name": "제12회 김대중 평화 마라톤",
+   "location": "뚝섬한강공원 수변무대",
+   "region": null,
+   "distances": [
+    "하프",
+    "10km",
+    "5km"
+   ],
+   "organizer": "김대중재단",
+   "phone": "02-569-5551",
+   "registration": "2026년12월1일~2027년3월21일",
+   "homepage": "http://kdjrun.kr/"
+  },
+  {
+   "date": "2027-03-27",
+   "dow": "토",
+   "name": "제24회 태화강 국제 마라톤",
+   "location": "태화강 국가정원 야외공연장",
+   "region": null,
+   "distances": [
+    "풀",
+    "하프",
+    "10km",
+    "5km"
+   ],
+   "organizer": "(주)울산매일신문사",
+   "phone": "052-271-8701",
+   "registration": "2027년1월1일~2027년2월21일",
+   "homepage": "http://www.ulsanmaeilmara.com"
+  },
+  {
+   "date": "2027-03-27",
+   "dow": "토",
+   "name": "제2회 입춘대길 춘천소양강마라톤",
+   "location": "강원춘천시 소양강댐 하류주차장",
+   "region": "강원",
+   "distances": [
+    "10km",
+    "5km"
+   ],
+   "organizer": "강원도민일보",
+   "phone": "033-260-9351",
+   "registration": "2026년12월3일~2027년2월12일",
+   "homepage": "http://ccpmarathon.kr/spring"
   },
   {
    "date": "2027-03-28",
@@ -9939,8 +10271,39 @@
    ],
    "organizer": "전국마라톤협회",
    "phone": "042-638-1080",
-   "registration": "2026년9월17일~2026년10월30일",
+   "registration": "2026년9월17일~2027년2월30일",
    "homepage": "http://mara1080.com/event/92394e8e-a27c-4c3a-b286-7233340a9e7a"
+  },
+  {
+   "date": "2027-04-03",
+   "dow": "토",
+   "name": "장수트레일레이스 Spring 노스페이스",
+   "location": "장수종합경기장",
+   "region": "전북 장수",
+   "distances": [
+    "JTR 70",
+    "JTR 38P"
+   ],
+   "organizer": "주식회사 락앤런",
+   "phone": "063-353-2025",
+   "registration": "2026년12월2일~2027년2월31일",
+   "homepage": "http://rocknrun.kr"
+  },
+  {
+   "date": "2027-04-03",
+   "dow": "토",
+   "name": "버닝런 2027",
+   "location": "한강공원 여의도 너른들판",
+   "region": null,
+   "distances": [
+    "10km",
+    "5km",
+    "7km"
+   ],
+   "organizer": "(주)비즈한국",
+   "phone": "070-7706-1011",
+   "registration": "2027년1월4일~2027년3월2일",
+   "homepage": "http://www.burningrun.co.kr"
   },
   {
    "date": "2027-04-04",
@@ -9962,13 +10325,45 @@
   {
    "date": "2027-04-10",
    "dow": "토",
+   "name": "2027 월드런 마라톤 페스타",
+   "location": "금산세계인삼엑스포광장",
+   "region": "충남 금산",
+   "distances": [
+    "풀",
+    "하프",
+    "10km",
+    "5km"
+   ],
+   "organizer": "전국마라톤협회",
+   "phone": "042- 638-1080",
+   "registration": "2026년12월9일~2027년3월31일",
+   "homepage": "http://mara1080.com/event/3dfc6737-6633-40a0-bffb-0d07c69d638a"
+  },
+  {
+   "date": "2027-04-10",
+   "dow": "토",
+   "name": "제23회 청남대울트라마라톤대회",
+   "location": "청남대",
+   "region": null,
+   "distances": [
+    "100km"
+   ],
+   "organizer": "청남대울트라마라톤조직위",
+   "phone": "010-2402-3604",
+   "registration": "2027년1월1일~2027년2월28일",
+   "homepage": "http://cndu.kr"
+  },
+  {
+   "date": "2027-04-10",
+   "dow": "토",
    "name": "제16회 양천마라톤대회",
    "location": "(목동) 안양천 해마루축구장",
    "region": "경기 안양",
    "distances": [
     "하프",
     "10km",
-    "5km"
+    "5km",
+    "패밀리런"
    ],
    "organizer": "양천구",
    "phone": "02-2647-4488",
@@ -9978,17 +10373,34 @@
   {
    "date": "2027-04-11",
    "dow": "일",
-   "name": "제6회 산악울트라 UTMB,ITRA",
-   "location": "수서역7번출구",
-   "region": null,
+   "name": "2027 고래마라톤",
+   "location": "울산광역시 태화강 둔치",
+   "region": "울산",
    "distances": [
-    "90km",
-    "38km"
+    "하프",
+    "10km",
+    "5km"
    ],
-   "organizer": "(사)한국산악마라톤연맹",
-   "phone": "02-424-2195",
-   "registration": "2026년10월15일~2026년12월15일",
-   "homepage": "http://koreatrail.net"
+   "organizer": "울산광역시 남구육상연맹",
+   "phone": "010-4586-6945",
+   "registration": "2026년12월21일~2026년4월11일",
+   "homepage": "http://gorae-2027-load-check.poisedname32.chatgpt.site/"
+  },
+  {
+   "date": "2027-04-11",
+   "dow": "일",
+   "name": "제2회 안양천 벚꽃 마라톤",
+   "location": "안양천 영롱이 억새구장",
+   "region": "경기 안양",
+   "distances": [
+    "하프",
+    "10km",
+    "5km"
+   ],
+   "organizer": "(사)대한생활체육연맹",
+   "phone": "02-2636-7775",
+   "registration": "2026년12월9일~2027년4월4일",
+   "homepage": "http://flowerrun.kr/"
   },
   {
    "date": "2027-04-11",
@@ -10003,8 +10415,54 @@
    ],
    "organizer": "인천k-마라톤조직위",
    "phone": "070-7766-1238",
-   "registration": "2026년11월10일~2026년11월30일",
+   "registration": "2026년12월3일~2026년12월30일",
    "homepage": "http://k-player.or.kr/incheon2027"
+  },
+  {
+   "date": "2027-04-17",
+   "dow": "토",
+   "name": "제6회 산악울트라 UTMB,ITRA",
+   "location": "수서역7번출구",
+   "region": null,
+   "distances": [
+    "90km",
+    "38km"
+   ],
+   "organizer": "(사)한국산악마라톤연맹",
+   "phone": "02-424-2195",
+   "registration": "2026년10월15일~2027년3월31일",
+   "homepage": "http://koreatrail.net"
+  },
+  {
+   "date": "2027-04-18",
+   "dow": "일",
+   "name": "제4회 무등산더블하트국제트레일런",
+   "location": "조선대학교",
+   "region": null,
+   "distances": [
+    "16km/36km",
+    "51.8km"
+   ],
+   "organizer": "한국백혈병소아암협회/시유케이컴",
+   "phone": "010-8653-8610",
+   "registration": "2026년12월4일~2027년3월30일",
+   "homepage": "http://www.cuk-sports.com/"
+  },
+  {
+   "date": "2027-04-18",
+   "dow": "일",
+   "name": "2027 나눔 레이스 인 용인",
+   "location": "세리박 위드 용인",
+   "region": "경기 용인",
+   "distances": [
+    "10km",
+    "5km",
+    "15km"
+   ],
+   "organizer": "한국장애인문화협회 등",
+   "phone": "070-7722-1290",
+   "registration": "2026년12월1일~2026년12월15일",
+   "homepage": "http://nanumrun.or.kr/main.php"
   },
   {
    "date": "2027-04-18",
@@ -10019,7 +10477,7 @@
    ],
    "organizer": "기장바다마라톤조직위",
    "phone": "051-723-6686",
-   "registration": "2027년2월2일~2027년2월20일",
+   "registration": "2027년2월2일~2027년3월20일",
    "homepage": "http://www.badarun.co.kr"
   },
   {
@@ -10052,14 +10510,14 @@
    ],
    "organizer": "민주평통포항시협의회",
    "phone": "054-241-0855",
-   "registration": "2026년12월1일~2027년1월31일",
+   "registration": "2026년12월17일~2027년1월31일",
    "homepage": "http://www.phrun.co.kr/"
   },
   {
    "date": "2027-05-16",
    "dow": "일",
-   "name": "제39회지리산UTMB INDEX 및 ITRA",
-   "location": "화엄사주차징",
+   "name": "제39회지리산UTMB INDEX/ITRA국제",
+   "location": "화엄사주차징성삼재중산리",
    "region": null,
    "distances": [
     "48km",
@@ -10076,7 +10534,7 @@
    "date": "2027-05-16",
    "dow": "일",
    "name": "소아암환우돕기 제24회 서울시민마라톤",
-   "location": "여의도 한강 물빛광장",
+   "location": "여의도(한강) 물빛광장",
    "region": null,
    "distances": [
     "하프",
@@ -10090,10 +10548,57 @@
    "homepage": "http://soaam.runningdr.co.kr/"
   },
   {
+   "date": "2027-05-22",
+   "dow": "토",
+   "name": "제2회 안양천 장미꽃 축제 마라톤",
+   "location": "신정교 하부 영롱이 억새구장",
+   "region": null,
+   "distances": [
+    "하프",
+    "10km",
+    "5km"
+   ],
+   "organizer": "(사)행복한가게",
+   "phone": "02-2636-7775",
+   "registration": "2026년12월9일~2027년5월16일",
+   "homepage": "http://roserun.kr/"
+  },
+  {
+   "date": "2027-05-22",
+   "dow": "토",
+   "name": "2027 금강울트라마라톤",
+   "location": "금강보행교 남단 수변광장",
+   "region": null,
+   "distances": [
+    "100km",
+    "50km"
+   ],
+   "organizer": "금강울트라마라톤 운영본부",
+   "phone": "042-544-3809",
+   "registration": "2026년12월1일~2027년4월30일",
+   "homepage": "http://gultra100k.kr"
+  },
+  {
+   "date": "2027-05-23",
+   "dow": "일",
+   "name": "제4회 마스터즈 하프 마라톤",
+   "location": "뚝섬한강공원 수변무대",
+   "region": null,
+   "distances": [
+    "하프",
+    "10km",
+    "5km"
+   ],
+   "organizer": "(사)사회안전예방중앙회",
+   "phone": "02-2636-6543",
+   "registration": "2026년12월1일~2027년5월23일",
+   "homepage": "http://mastershalf.kr/"
+  },
+  {
    "date": "2027-05-23",
    "dow": "일",
    "name": "희망드림 제24회 새벽강변 국제마라톤",
-   "location": "여의도 한강 물빛광장",
+   "location": "여의도(한강) 물빛광장",
    "region": null,
    "distances": [
     "하프",
@@ -10101,10 +10606,104 @@
     "5km",
     "3km가족런"
    ],
-   "organizer": "세계일보 · (사)한국마라톤협회",
+   "organizer": "(사)한국마라톤협회",
    "phone": "02-2647-4488",
    "registration": "2027년1월25일~2027년2월26일",
    "homepage": "http://amarunsb.com/"
+  },
+  {
+   "date": "2027-05-30",
+   "dow": "일",
+   "name": "2027 백양산 숲길건강달리기",
+   "location": "학생문화회관(성지곡)",
+   "region": null,
+   "distances": [
+    "하프",
+    "10km",
+    "6km"
+   ],
+   "organizer": "(사)부산아마추어마라톤클럽연맹",
+   "phone": "010-6710-2023",
+   "registration": "2027년1월1일~2027년4월30일",
+   "homepage": "http://www.bsama.co.kr/"
+  },
+  {
+   "date": "2027-06-13",
+   "dow": "일",
+   "name": "제23회 영덕해변전국마라톤",
+   "location": "고래불해수욕장일원 해안도로",
+   "region": null,
+   "distances": [
+    "하프",
+    "10km",
+    "5km"
+   ],
+   "organizer": "영덕군",
+   "phone": "010-5944-2686",
+   "registration": "2027년1월1일~2027년3월25일",
+   "homepage": "http://www.runmp.kr"
+  },
+  {
+   "date": "2027-07-18",
+   "dow": "일",
+   "name": "2027 쿨밸리트레일레이스",
+   "location": "장수종합경기장",
+   "region": "전북 장수",
+   "distances": [
+    "18km"
+   ],
+   "organizer": "주식회사 락앤런",
+   "phone": "063-353-2025",
+   "registration": "2027년3월1일~2027년5월31일",
+   "homepage": "http://rocknrun.kr"
+  },
+  {
+   "date": "2027-08-14",
+   "dow": "토",
+   "name": "2027 장수 나이트 트레일",
+   "location": "장수종합경기장",
+   "region": "전북 장수",
+   "distances": [
+    "38K",
+    "14K"
+   ],
+   "organizer": "락앤런",
+   "phone": "063-353-2025",
+   "registration": "2027년4월27일~2026년11월27일",
+   "homepage": "http://rocknrun.kr"
+  },
+  {
+   "date": "2027-08-15",
+   "dow": "일",
+   "name": "제40회UTMBINDEX/ITRA 지리산 종주",
+   "location": "화엄사성삼재중산리",
+   "region": null,
+   "distances": [
+    "48km",
+    "40km",
+    "34km",
+    "21km"
+   ],
+   "organizer": "(사)한국산악마라톤목포연맹",
+   "phone": "010-3631-1413",
+   "registration": "2026년11월29일~2027년7월31일",
+   "homepage": "http://koreatrail.net"
+  },
+  {
+   "date": "2027-09-25",
+   "dow": "토",
+   "name": "장수트레일레이스 Fall with 노스페이스",
+   "location": "장수종합경기장",
+   "region": "전북 장수",
+   "distances": [
+    "100km",
+    "JTR Miler",
+    "JTR 40J"
+   ],
+   "organizer": "주식회사 락앤런",
+   "phone": "063-353-2025",
+   "registration": "2027년2월10일~2027년6월10일",
+   "homepage": "http://rocknrun.kr"
   },
   {
    "date": "2027-09-26",
