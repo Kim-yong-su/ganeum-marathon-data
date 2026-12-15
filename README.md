@@ -4,6 +4,7 @@
 
 - `marathons.json` — 대회 일정(GitHub Pages로 서빙). 필드: date · dow · name · location · region · distances · organizer · phone · registration · homepage
 - `scrape.py` — 스크래퍼(지역 매핑 + 종목 콤마보정). 기본은 **올해와 다음 해**를 함께 받는다(올해만 받으면 연말에 일정이 비어 간다).
+- `kr_marathon_schedule/` — roadrun.co.kr 목록·상세 페이지를 읽는 수집 코드. 원래 PyPI 패키지였는데 원작자가 2026-11-28에 내려서(주간 갱신 3번 연속 설치 실패) 원작자 코드(MIT, 커밋 `fd2c154`)를 그대로 이 저장소에 넣었다. 출처와 라이선스는 `kr_marathon_schedule/LICENSE`.
 - `test_scrape.py` — 연도·중복·안전 검사 시험. 자동 갱신 전에 먼저 돈다.
 - `.github/workflows/refresh.yml` — 주간 자동 갱신(cron)
 

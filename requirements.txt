@@ -1,1 +1,3 @@
-kr-marathon-schedule
+# kr_marathon_schedule/ 은 이 저장소에 들어 있다(PyPI에서 내려감, 2026-11-28). 아래는 그 코드가 쓰는 부품.
+beautifulsoup4==4.15.0
+requests==2.34.2
